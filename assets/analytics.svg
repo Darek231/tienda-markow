@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-label="Gráficos de análisis de datos">
+<rect width="400" height="300" rx="20" fill="#e8f0ea"/>
+<g stroke="#cfdcd3" stroke-width="2"><path d="M40 60h320M40 120h320M40 180h320M40 240h320"/></g>
+<g fill="#a8c7b5"><rect x="60" y="170" width="36" height="70" rx="6"/><rect x="120" y="130" width="36" height="110" rx="6"/><rect x="180" y="150" width="36" height="90" rx="6"/></g>
+<g fill="#668b7b"><rect x="240" y="90" width="36" height="150" rx="6"/><rect x="300" y="110" width="36" height="130" rx="6"/></g>
+<polyline points="60,200 120,150 180,170 240,95 300,115 340,70" fill="none" stroke="#355d4b" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g fill="#355d4b"><circle cx="60" cy="200" r="6"/><circle cx="120" cy="150" r="6"/><circle cx="180" cy="170" r="6"/><circle cx="240" cy="95" r="6"/><circle cx="300" cy="115" r="6"/><circle cx="340" cy="70" r="6"/></g>
+</svg>
